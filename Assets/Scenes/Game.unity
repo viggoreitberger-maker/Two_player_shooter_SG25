@@ -170,14 +170,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.5943396, g: 0.5943396, b: 0.5943396, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -3093919612013818472, guid: a4c87ac78bceff841b88e332c83f791b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -530,7 +530,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 332547aff920f0b45bbb415ccaa36008, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 3
+  maxHealth: 5
   hurtSound: {fileID: 0}
   gameOverSceneName: MainMenu
   healthbar: {fileID: 2004636305}
@@ -710,8 +710,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
   fireButton: 1
   fireDirection: {x: 15, y: 0}
-  coolDown: 0.5
-  prefab: {fileID: 1124808805158173705, guid: f8df825fd5bf5dc4a9f40bb6a9f28003, type: 3}
+  coolDown: 1.5
+  prefab: {fileID: 194231363442367544, guid: ca9ad7badcf00aa40b825819d4d99380, type: 3}
   spawnLocation: {fileID: 0}
 --- !u!95 &1079991660
 Animator:
@@ -723,7 +723,7 @@ Animator:
   m_GameObject: {fileID: 1079991652}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 3623373087439757951, guid: dcb6d58f7a918404d9dddac69e7a9d1c, type: 3}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -785,14 +785,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8773585, g: 0.3600481, b: 0.3600481, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7482667652216324306, guid: c257d603549b4094f9a38aaa2cc59771, type: 3}
+  m_Sprite: {fileID: -4550148655346368515, guid: c16bdd1be0f0e344b825b6ada60e9b48, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1142,7 +1142,7 @@ Animator:
   m_GameObject: {fileID: 1893121133}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 3623373087439757951, guid: dcb6d58f7a918404d9dddac69e7a9d1c, type: 3}
+  m_Controller: {fileID: 0}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -1212,7 +1212,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7313615189361954765, guid: 3660dcda4658eaf46929caab13fe90b9, type: 3}
+  m_Sprite: {fileID: 5741167529614471521, guid: e40656061a8efb14592b907c9b4ac203, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1280,14 +1280,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8773585, g: 0.3600481, b: 0.3600481, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7482667652216324306, guid: c257d603549b4094f9a38aaa2cc59771, type: 3}
+  m_Sprite: {fileID: 7313615189361954765, guid: 3660dcda4658eaf46929caab13fe90b9, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
