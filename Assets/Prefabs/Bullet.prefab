@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: -7308023453499278202, guid: 8c20a05ad78af2140bd88dd1ea1b8940, type: 3}
   m_Color: {r: 0.7735849, g: 0.6132992, b: 0.21529014, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -144,6 +144,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
   hurtAmount: 1
   destroyOnTouch: 1
+  destroyOutsideScreen: 1
 --- !u!50 &6461344974895252204
 Rigidbody2D:
   serializedVersion: 5
