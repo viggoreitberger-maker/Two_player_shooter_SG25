@@ -365,7 +365,7 @@ MonoBehaviour:
   m_LightType: 4
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.12578613, g: 0.12578613, b: 0.12578613, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -801,7 +801,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
   fireButton: 1
   fireDirection: {x: 15, y: 0}
-  coolDown: 1.5
+  coolDown: 1.15
   prefab: {fileID: 194231363442367544, guid: ca9ad7badcf00aa40b825819d4d99380, type: 3}
   spawnLocation: {fileID: 0}
 --- !u!95 &1079991660
